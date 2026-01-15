@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@keyframes scan {
+  0% { transform: translateY(0vh); }
+  100% { transform: translateY(100vh); }
+}
+.animate-scan {
+  animation: scan 4s linear infinite;
+}
